@@ -1,0 +1,1 @@
+import{P as e}from"./PeopleScreen-DHb-hm0R.js";import{o as r,c as o}from"./index-r5PCfItJ.js";import"./CampusMap-DMQB14wl.js";import"./sse-urls-CyNlBZx7.js";const _={__name:"TeacherScreen",setup(c){return(t,a)=>(r(),o(e,{mode:"teacher"}))}};export{_ as default};
